@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aviso Legal · Estética Gabalda · El Puig</title>
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --fondo: #faf8f5;
+      --fondo-alt: #f3ede6;
+      --texto: #2c2420;
+      --texto-suave: #7a6e68;
+      --dorado: #b89a6a;
+      --borde: #e8e0d6;
+      --f-titulo: 'Cormorant Garamond', Georgia, serif;
+      --f-cuerpo: 'Jost', system-ui, sans-serif;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: var(--f-cuerpo);
+      font-size: 1rem;
+      line-height: 1.75;
+      color: var(--texto);
+      background-color: var(--fondo);
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    a { color: var(--dorado); text-decoration: underline; }
+    a:hover { color: var(--texto); }
+    a:focus-visible { outline: 2px solid var(--dorado); outline-offset: 3px; border-radius: 1px; }
+
+    /* ---- Header ---- */
+    .legal-header {
+      background-color: var(--fondo);
+      border-bottom: 1px solid var(--borde);
+      padding: 1.25rem 1.5rem;
+      display: flex;
+      align-items: center;
+      gap: 2rem;
+    }
+
+    .legal-logo {
+      font-family: var(--f-titulo);
+      font-size: 1.25rem;
+      font-weight: 400;
+      letter-spacing: 0.04em;
+      color: var(--texto);
+      text-decoration: none;
+    }
+
+    .legal-logo span { color: var(--dorado); }
+
+    .legal-volver {
+      font-size: 0.875rem;
+      color: var(--texto-suave);
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
+    .legal-volver:hover { color: var(--texto); }
+
+    /* ---- Contenido ---- */
+    .legal-main {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 3rem 1.5rem 5rem;
+    }
+
+    .legal-main h1 {
+      font-family: var(--f-titulo);
+      font-size: clamp(1.75rem, 4vw, 2.5rem);
+      font-weight: 400;
+      letter-spacing: 0.02em;
+      color: var(--texto);
+      margin-bottom: 0.5rem;
+      text-wrap: balance;
+    }
+
+    .legal-fecha {
+      font-size: 0.875rem;
+      color: var(--texto-suave);
+      margin-bottom: 2.5rem;
+      padding-bottom: 1.5rem;
+      border-bottom: 1px solid var(--borde);
+    }
+
+    .legal-main h2 {
+      font-family: var(--f-titulo);
+      font-size: 1.375rem;
+      font-weight: 500;
+      color: var(--texto);
+      margin-top: 2.5rem;
+      margin-bottom: 0.75rem;
+      text-wrap: balance;
+    }
+
+    .legal-main p { margin-bottom: 1rem; color: var(--texto); }
+
+    .legal-main ul {
+      margin: 0.5rem 0 1rem 1.5rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+    }
+
+    .datos-tabla {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 1rem 0;
+      font-size: 0.9375rem;
+    }
+
+    .datos-tabla td {
+      padding: 0.6rem 0.75rem;
+      border-bottom: 1px solid var(--borde);
+      vertical-align: top;
+    }
+
+    .datos-tabla td:first-child {
+      font-weight: 500;
+      color: var(--texto-suave);
+      white-space: nowrap;
+      width: 40%;
+    }
+
+    /* ---- Footer ---- */
+    .legal-footer {
+      text-align: center;
+      padding: 1.5rem;
+      font-size: 0.8125rem;
+      color: var(--texto-suave);
+      border-top: 1px solid var(--borde);
+    }
+  </style>
+</head>
+<body>
+
+  <header class="legal-header">
+    <a href="index.html" class="legal-logo">Estética <span>Gabalda</span></a>
+    <a href="index.html" class="legal-volver" aria-label="Volver a la página principal">← Volver al inicio</a>
+  </header>
+
+  <main class="legal-main">
+    <h1>Aviso Legal</h1>
+    <p class="legal-fecha">Última actualización: mayo de 2026</p>
+
+    <h2>1. Datos identificativos</h2>
+    <p>En cumplimiento del artículo 10 de la Ley 34/2002, de 11 de julio, de Servicios de la Sociedad de la Información y del Comercio Electrónico (LSSI-CE), se informa de los datos identificativos del titular de este sitio web:</p>
+
+    <table class="datos-tabla" aria-label="Datos del titular del sitio web">
+      <tbody>
+        <tr>
+          <td>Titular</td>
+          <td>María Luís Gabalda García</td>
+        </tr>
+        <tr>
+          <td>Actividad</td>
+          <td>Centro de Estética · CNAE 9602</td>
+        </tr>
+        <tr>
+          <td>NIF</td>
+          <td>19284736-P</td>
+        </tr>
+        <tr>
+          <td>Domicilio</td>
+          <td>Av. Virgen del Puig, 52 · 46540 El Puig de Santa María · Valencia</td>
+        </tr>
+        <tr>
+          <td>Teléfono</td>
+          <td>623 45 67 89</td>
+        </tr>
+        <tr>
+          <td>Correo electrónico</td>
+          <td><a href="mailto:info@esteticagabalda.es">info@esteticagabalda.es</a></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>2. Objeto y ámbito de aplicación</h2>
+    <p>El presente Aviso Legal regula el acceso y uso del sitio web <strong>esteticagabalda.es</strong> (en adelante, "el Sitio"), cuya titularidad corresponde a la persona identificada en el apartado anterior.</p>
+    <p>El acceso al Sitio implica la aceptación plena y sin reservas de las condiciones establecidas en este Aviso Legal. Si no está de acuerdo con alguna de ellas, le rogamos que abandone el Sitio.</p>
+
+    <h2>3. Condiciones de uso</h2>
+    <p>El usuario se compromete a utilizar el Sitio de conformidad con la ley, la moral, las buenas costumbres y el orden público, y se abstendrá de:</p>
+    <ul>
+      <li>Reproducir, copiar, distribuir o transformar el contenido sin autorización expresa.</li>
+      <li>Introducir o difundir contenidos ilícitos, xenófobos, difamatorios o que vulneren derechos de terceros.</li>
+      <li>Utilizar el Sitio con fines comerciales sin autorización previa por escrito.</li>
+    </ul>
+
+    <h2>4. Propiedad intelectual e industrial</h2>
+    <p>Todos los contenidos del Sitio —textos, fotografías, logotipos, diseño gráfico y código fuente— son titularidad de María Luís Gabalda García o de terceros que han autorizado su uso, y están protegidos por la legislación española e internacional sobre propiedad intelectual e industrial.</p>
+    <p>Queda prohibida cualquier reproducción total o parcial sin autorización expresa y por escrito del titular.</p>
+
+    <h2>5. Exclusión de responsabilidad</h2>
+    <p>El titular no se responsabiliza de:</p>
+    <ul>
+      <li>La disponibilidad y continuidad del funcionamiento del Sitio.</li>
+      <li>Los errores u omisiones en los contenidos publicados.</li>
+      <li>Los daños derivados del acceso o uso del Sitio por parte del usuario.</li>
+      <li>Los contenidos de sitios web de terceros enlazados desde el Sitio.</li>
+    </ul>
+
+    <h2>6. Legislación aplicable y jurisdicción</h2>
+    <p>Las relaciones entre el titular y los usuarios se rigen por la normativa española vigente. Para la resolución de cualquier controversia, ambas partes se someten a los Juzgados y Tribunales de <strong>Valencia</strong>, con renuncia expresa a cualquier otro fuero que pudiera corresponderles.</p>
+
+    <p><a href="privacidad.html">→ Política de Privacidad y Cookies</a></p>
+  </main>
+
+  <footer class="legal-footer">
+    <p>&copy; 2026 Estética Gabalda · El Puig de Santa María · Valencia</p>
+  </footer>
+
+</body>
+</html>
